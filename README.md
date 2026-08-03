@@ -31,7 +31,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <br>
         $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
         $\color{#73C7C7}{\textsf{IT / ITS}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{THEY / THEM}}$<br>
-        $\color{#F9EBB8}{\textsf{TWENTY}}$ $\color{#73C7C7}{\textsf{(July 29th 2005)}}$<br>
+        $\color{#F9EBB8}{\textsf{TWENTY1}}$ $\color{#73C7C7}{\textsf{(July 29th 2005)}}$<br>
         $\color{#F9EBB8}{\textsf{Blasian}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{AuDHD}}$
         <br>
       </th>
