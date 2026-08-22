@@ -51,12 +51,9 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
             $\color{#73C7C7}{\textsf{more than likely off-tab, so whisper me if you}}$<br>
             $\color{#73C7C7}{\textsf{need something!}}$
             <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I don't really accept friend requests while}}$<br>
-            $\color{#F9EBB8}{\textsf{I'm on Safe.}}$
-            <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{PLEASE don't say anything seriously sexual}}$<br>
-            $\color{#73C7C7}{\textsf{about me, it makes me really uncomfortable!}}$<br>
-            $\color{#73C7C7}{\textsf{Juvenile jokes about balls and stuff are fine.}}$
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{PLEASE don't say anything seriously sexual}}$<br>
+            $\color{#F9EBB8}{\textsf{about me, it makes me really uncomfortable!}}$<br>
+            $\color{#F9EBB8}{\textsf{Juvenile jokes about balls and stuff are fine.}}$
         </td>
       </table>
     </table>
@@ -68,19 +65,15 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <tr></tr>
         <td align="center">
           <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
-          $\color{#E05B34}{\textsf{🌣}}$ <a href="https://basic-dni.crd.co/"><ins>Basic DNI Criteria</a>
+          $\color{#E05B34}{\textsf{🌣}}$ <a href="https://dni-criteria.carrd.co/"><ins>Basic DNI Criteria</a>
           <br>
           $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
           <br>
             $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Mr. Puzzles skins, so sorry guys but I have}}$<br>
           $\color{#73C7C7}{\textsf{a vendetta against him}}$
           <a href="https://www.tumblr.com/modmad/812256923227488256/re-smg4-mr-puzzles?source=share">(link to why)</a>
-          <br>
-          $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Generally, I don't want to interact with folks}}$<br>
-          $\color{#F9EBB8}{\textsf{under 17. However, if I'm on Safe and you}}$<br>
-          $\color{#F9EBB8}{\textsf{wanna crown me or something, that's fine!}}$
           <br><br>
-          $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{I DON'T HIDE PEOPLE, I ONLY BLOCK CHATS!}}$
+          $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I DON'T HIDE PEOPLE, I ONLY BLOCK CHATS!}}$
         </td>
       </table>
       </td>
