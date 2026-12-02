@@ -23,8 +23,8 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
   <table border="0" align="right"> <!--- QUICK ABOUT ME TABLE -->
     <tr align="center"></tr>
       <th>
-        <a href="https://thathandsomedevil.atabook.org/"><img src="https://drive.google.com/uc?id=1wh2BR8GXRWLoZsirwb6ZBiOIkNWN5oUK" alt="ata" height="50px" title="CLICK FOR ATABOOK" ></a>
-        <a href="https://last.fm/user/lectricstat"><img src="https://drive.google.com/uc?id=1jCp0KcS8P4kDixLNT60wtm56gcP0gueT" alt="lastfm" height="50px" title="CLICK FOR LAST.FM" ></a>
+        <a href="https://thathandsomedevil.atabook.org/"><img src="https://www.dropbox.com/scl/fi/4xtcw4u6wx3jqz61bwhcg/atabookypas.gif?rlkey=9soyu80bipvg8lc0wbzqf5bm8&raw=1" alt="ata" height="50px" title="CLICK FOR ATABOOK" ></a>
+        <a href="https://last.fm/user/lectricstat"><img src="https://www.dropbox.com/scl/fi/nvvp1zv2x17m1v6a7himk/lastfmypas.gif?rlkey=c9czlwm9oypctwtog6awqcymq&raw=1" alt="lastfm" height="50px" title="CLICK FOR LAST.FM" ></a>
         <a href="https://bullet-math.straw.page/"><img src="https://drive.google.com/uc?id=1eEfzgkM1s2Tbuh9kMAx0a5g_9oilIFEa" alt="strawpage" height="50px" title="CLICK FOR STRAWPAGE" ></a><br>
         <a href="https://en.pronouns.page/@bullet-math"><img src="https://drive.google.com/uc?id=1hHaVZKyKnEF2hKXCLcgUKUEN23bC1cTN" alt="pronounspage" height="50px" title="CLICK FOR PRONOUNS.PAGE" ></a>
         <a href="https://bulletmath.sprout.spot"><img src="https://www.dropbox.com/scl/fi/fdgp0blpw40l0bjytkity/sproutypas.gif?rlkey=kv0l8xt4o516cyqrykufrvqds&raw=1" alt="sprout spot" height="50px" title="CLICK FOR SPROUT.SPOT" ></a>
