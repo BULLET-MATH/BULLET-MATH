@@ -61,27 +61,25 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
     <table border="0" align="right"> <!--- DNI -->
       <tr></tr>
       <td>
-      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110px" height="240px" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
+      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110px" height="310px" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
       <table align="left">
         <tr></tr>
         <td align="center">
           <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
-          $\color{#E05B34}{\textsf{🌣}}$ <a href="https://dni-criteria.carrd.co/"><ins>Basic DNI Criteria</a>
           Bigots
           <br>
           Pro-ship/Pro-fic
           <br>
-          TERFs & Transmeds
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{TERFs & Transmeds}}$
           <br>
-          Pro-endo
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Pro-Endo}}$
           <br>
-          Anti-Recovery
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Anti-Recovery}}$
           <br>
-          $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
-          <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Mr. Puzzles skins, so sorry guys but I have}}$<br>
-          $\color{#73C7C7}{\textsf{a vendetta against him}}$
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Mr. Puzzles skins, so sorry guys but I have}}$<br>$\color{#73C7C7}{\textsf{a vendetta against him}}$
           <a href="https://www.tumblr.com/modmad/812256923227488256/re-smg4-mr-puzzles?source=share">(link to why)</a>
+            <br>
+          $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
           <br><br>
           $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I DON'T HIDE PEOPLE, I ONLY BLOCK CHATS!}}$
         </td>
