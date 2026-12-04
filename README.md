@@ -23,7 +23,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
   <table border="0" align="center"> <!--- QUICK ABOUT ME TABLE -->
     <tr align="center"></tr>
       <th align="center">
-        <br><a href=""><img align="left" src="https://www.dropbox.com/scl/fi/qhtdosen1vypchli0lvwn/ypaslounge.png?rlkey=98cz2s4s64zsdn40b87rsr971&st=lysibwsl&raw=1"></a>
+        <a href=""><img align="left" src="https://www.dropbox.com/scl/fi/qhtdosen1vypchli0lvwn/ypaslounge.png?rlkey=98cz2s4s64zsdn40b87rsr971&st=lysibwsl&raw=1"></a>
         <a href="https://thathandsomedevil.atabook.org/"><img src="https://www.dropbox.com/scl/fi/4xtcw4u6wx3jqz61bwhcg/atabookypas.gif?rlkey=9soyu80bipvg8lc0wbzqf5bm8&raw=1" alt="ata" height="50px" title="CLICK FOR ATABOOK" ></a>
         <a href="https://last.fm/user/lectricstat"><img src="https://www.dropbox.com/scl/fi/nvvp1zv2x17m1v6a7himk/lastfmypas.gif?rlkey=c9czlwm9oypctwtog6awqcymq&raw=1" alt="lastfm" height="50px" title="CLICK FOR LAST.FM" ></a><br>
         <a href="https://bullet-math.straw.page/"><img src="https://www.dropbox.com/scl/fi/r0kt98kss8moebucseawu/ypasstrawp.gif?rlkey=j0jsllpph1x94kx6ua3z1z31h&raw=1" alt="strawpage" height="50px" title="CLICK FOR STRAWPAGE" ></a>
@@ -31,7 +31,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <a href="https://bulletmath.sprout.spot"><img src="https://www.dropbox.com/scl/fi/fdgp0blpw40l0bjytkity/sproutypas.gif?rlkey=kv0l8xt4o516cyqrykufrvqds&raw=1" alt="sprout spot" height="50px" title="CLICK FOR SPROUT.SPOT" ></a>
         <br>
         <table><td>
-          <h2>$\color{#E05B34}\normalsize{\textsf{ABOUT ME}}$</h2>
+          <h4>$\color{#E05B34}\normalsize{\textsf{ABOUT ME}}$</h4>
           $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
           $\color{#73C7C7}{\textsf{IT / ITS}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{THEY / THEM}}$<br>
           $\color{#F9EBB8}{\textsf{TWENTY1}}$ $\color{#73C7C7}{\textsf{(July 29th 2005)}}$<br>
