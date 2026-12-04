@@ -45,7 +45,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
 <table align="center">
   <tr></tr>
     <td valign="top"> <!--- BYI -->
-      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="left" src="https://www.dropbox.com/scl/fi/18vddzu5vmwjo2abvdhj8/sideypas.png?rlkey=ox5jzjizo1w5hd1qw2zzb1efn&st=wbxcl5oc&raw=1" width="103" height="300" alt="side A" title="The age of bobby socks and ice cream sodas is gone.&#10;These people no longer feel constrained by the social rules of the past.&#10;An older generation could learn about fresh thinking from them.&#10;They have made what they consider their own peace with America,&#10;And are now involved in finding out WHO they are.&#10;A nation in turmoil needs the bigger, the newness, of a genre..."></a>
+      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="left" src="https://www.dropbox.com/scl/fi/18vddzu5vmwjo2abvdhj8/sideypas.png?rlkey=ox5jzjizo1w5hd1qw2zzb1efn&st=wbxcl5oc&raw=1" width="110" height="290" alt="side A" title="The age of bobby socks and ice cream sodas is gone.&#10;These people no longer feel constrained by the social rules of the past.&#10;An older generation could learn about fresh thinking from them.&#10;They have made what they consider their own peace with America,&#10;And are now involved in finding out WHO they are.&#10;A nation in turmoil needs the bigger, the newness, of a genre..."></a>
       <table align="right"><td align="center">
         <h2>$\color{#E78038}{\textsf{BEFORE YOU INTERACT}}$</h2>
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I have my idle on for 1 minute, so}}$<br>
@@ -60,7 +60,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
       </td></table>
     </td>
     <td valign="top">  <!--- DNI -->
-      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110" height="285" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
+      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110" height="290" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
       <table align="left"><td align="center">
         <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Bigots}}$<br>
