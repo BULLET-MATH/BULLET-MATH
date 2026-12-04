@@ -30,10 +30,13 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <a href="https://en.pronouns.page/@bullet-math"><img src="https://www.dropbox.com/scl/fi/72401q7xbxt902chgxhei/ypasprnpg.gif?rlkey=7yydmrthhplprmxlvb8khxwgn&raw=1" alt="pronounspage" height="50px" title="CLICK FOR PRONOUNS.PAGE" ></a><br>
         <a href="https://bulletmath.sprout.spot"><img src="https://www.dropbox.com/scl/fi/fdgp0blpw40l0bjytkity/sproutypas.gif?rlkey=kv0l8xt4o516cyqrykufrvqds&raw=1" alt="sprout spot" height="50px" title="CLICK FOR SPROUT.SPOT" ></a>
         <br>
-        $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
-        $\color{#73C7C7}{\textsf{IT / ITS}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{THEY / THEM}}$<br>
-        $\color{#F9EBB8}{\textsf{TWENTY1}}$ $\color{#73C7C7}{\textsf{(July 29th 2005)}}$<br>
-        $\color{#F9EBB8}{\textsf{Blasian}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{AuDHD}}$
+        <table><td>
+          <h2>$\color{#74C6C6}\large{\textsf{ABOUT ME}}$</h2>
+          $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
+          $\color{#73C7C7}{\textsf{IT / ITS}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{THEY / THEM}}$<br>
+          $\color{#F9EBB8}{\textsf{TWENTY1}}$ $\color{#73C7C7}{\textsf{(July 29th 2005)}}$<br>
+          $\color{#F9EBB8}{\textsf{Blasian}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{AuDHD}}$
+        </td></table>
         <br>
       </th>
   </table>
