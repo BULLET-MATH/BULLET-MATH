@@ -37,7 +37,6 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <br>
       </th>
   </table>
-  <a href=""><img align="right" src="https://www.dropbox.com/scl/fi/w32x2d3llqxccd272zes2/ypasstickered.png?rlkey=h4mmllvoae1fo3qgbkfxjkv9b&raw=1" width="340px" alt="Yasmine hodlding up a peace sign" title="look at her holding up a peace sign like she gives a shit god i hate her"></a> <!--- YPAS -->
   <table border="0" align="center"> <!--- DNI & BYI -->
     <tr></tr>
     <td> <!--- BYI -->
