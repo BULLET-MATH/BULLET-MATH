@@ -50,14 +50,13 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <tr></tr>
         <table align="right"><td align="center">
             <h2>$\color{#E78038}{\textsf{BEFORE YOU INTERACT}}$</h2>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I have my idle on for 1 minute, so}}$<br>$\color{#F9EBB8}{\textsf{don't worry if my pony falls asleep on you.}}$
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I have my idle on for 1 minute, so}}$<br>$\color{#F9EBB8}{\textsf{don't worry if my pony falls}}$<br>$\color{#F9EBB8}{\textsf{asleep on you.}}$
             <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{If I'm not actively talking with someone,}}$<br>$\color{#73C7C7}{\textsf{I'm more than likely off-tab, so whisper me}}$<br>
-            $\color{#73C7C7}{\textsf{if you need something!}}$
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{If I'm not actively talking with}}$<br>$\color{#73C7C7}{\textsf{someone, I'm likely off-tab, so}}$<br>$\color{#73C7C7}{\textsf{whisper me if you need something!}}$
             <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{PLEASE don't say anything seriously sexual}}$<br>
-            $\color{#F9EBB8}{\textsf{about me, it makes me really uncomfortable!}}$<br>
-            $\color{#F9EBB8}{\textsf{Juvenile jokes about balls and stuff are fine.}}$
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{PLEASE don't say anything seriously}}$<br>
+            $\color{#F9EBB8}{\textsf{sexual about me, it makes me}}$<br>
+            $\color{#F9EBB8}{\textsf{really uncomfortable!!}}$
         </td></table>
       </table>
     </table>
