@@ -126,16 +126,17 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         $\color{#F9EBB8}{\textsf{No other friends cause no one else made a button...}}$
       </td></table>
     </td>
-    <td valign="top">
+    <td>
       <table align="left"><td align="center">
         <h2>$\color{#73C7C7}{\textsf{LINK BACK TO THIS PAGE!}}$</h2>
-        <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"><br>
-          <details>
-              <summary>$\color{#E99934}{\textsf{Code 2 Copy}}$</summary>
-            ```bash
-              <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"></a>
-            ```
-          </details>
+        <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"></a><br>
+  <details>
+    <summary>$\color{#E99934}{\textsf{Code 2 Copy}}$</summary>
+    
+```json
+<a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"></a>
+```
+   </details>
       </td></table>
     </td>
 </table>
