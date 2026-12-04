@@ -70,7 +70,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
           <br>
           Pro-ship/Pro-fic
           <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{TERFs & Transmeds}}$
+            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{TERFs and Transmeds}}$
           <br>
             $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Pro-Endo}}$
           <br>
