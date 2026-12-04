@@ -117,28 +117,28 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
   </table>
 </p>
 
-<p align="center">
- <table align="left">
-    <tr></tr>
-    <td align="center">
-      <h2>$\color{#E78038}{\textsf{VISIT MY FRIENDS!!!!}}$</h2>
-      <a href="https://github.com/Vexuliii"><img src="https://drive.google.com/uc?id=1lN7sKiWEPOY-yZI6tOdTiwS1CYtRw1_i" title="GRAVE'S SITE!!" alt="button"></a><br>
-      $\color{#F9EBB8}{\textsf{No other friends cause no one else made a button...}}$
+<table align="center">
+  <tr></tr>
+    <td valign="top">
+      <table align="right"><td align="center">
+        <h2>$\color{#E78038}{\textsf{VISIT MY FRIENDS!!!!}}$</h2>
+        <a href="https://github.com/Vexuliii"><img src="https://drive.google.com/uc?id=1lN7sKiWEPOY-yZI6tOdTiwS1CYtRw1_i" title="GRAVE'S SITE!!" alt="button"></a><br>
+        $\color{#F9EBB8}{\textsf{No other friends cause no one else made a button...}}$
+      </td></table>
     </td>
-  </table>
-  <table align="right">
-    <tr></tr>
-    <td align="center">
-      <h2>$\color{#73C7C7}{\textsf{LINK BACK TO THIS PAGE!}}$</h2>
-      <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"><br>
-<details>
-  <summary>CODE</summary>
-```json
-  <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"></a>
-```
-</details>
-  </table>
-</p>
+    <td valign="top">
+      <table align="left"><td align="center">
+        <h2>$\color{#73C7C7}{\textsf{LINK BACK TO THIS PAGE!}}$</h2>
+        <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"><br>
+          <details>
+              <summary>$\color{#E99934}{\textsf{Code 2 Copy}}$</summary>
+            ```bash
+              <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"></a>
+            ```
+          </details>
+      </td></table>
+    </td>
+</table>
 
 <br>
 <img src="https://drive.google.com/uc?id=1t2F0_Z9RlTupx757T_bBogYt0yAYa7wv" alt="ypas divider" width="8000px">
