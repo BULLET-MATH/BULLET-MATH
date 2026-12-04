@@ -41,51 +41,40 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
     <tr></tr>
     <table align="center"><td>$\color{#F9EBB8}{\LARGE{\textsf{I DON'T HIDE PEOPLE, I ONLY BLOCK CHATS!}}}$</td></table>
   </table>
-    
-  <table border="0" align="left"> <!--- DNI & BYI -->
-    <tr></tr>
-    <td> <!--- BYI -->
-      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="left" src="https://www.dropbox.com/scl/fi/18vddzu5vmwjo2abvdhj8/sideypas.png?rlkey=ox5jzjizo1w5hd1qw2zzb1efn&st=wbxcl5oc&raw=1" width="103px" height="310px" alt="side A" title="The age of bobby socks and ice cream sodas is gone.&#10;These people no longer feel constrained by the social rules of the past.&#10;An older generation could learn about fresh thinking from them.&#10;They have made what they consider their own peace with America,&#10;And are now involved in finding out WHO they are.&#10;A nation in turmoil needs the bigger, the newness, of a genre..."></a>
-      <table align="right">
-        <tr></tr>
-        <table align="right"><td align="center">
-            <h2>$\color{#E78038}{\textsf{BEFORE YOU INTERACT}}$</h2>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I have my idle on for 1 minute, so}}$<br>$\color{#F9EBB8}{\textsf{don't worry if my pony falls}}$<br>$\color{#F9EBB8}{\textsf{asleep on you.}}$
-            <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{If I'm not actively talking with}}$<br>$\color{#73C7C7}{\textsf{someone, I'm likely off-tab, so}}$<br>$\color{#73C7C7}{\textsf{whisper me if you need something!}}$
-            <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{PLEASE don't say anything seriously}}$<br>
-            $\color{#F9EBB8}{\textsf{sexual about me, it makes me}}$<br>
-            $\color{#F9EBB8}{\textsf{really uncomfortable!!}}$
-        </td></table>
-      </table>
-    </table>
-    <table border="0" align="right"> <!--- DNI -->
-      <tr></tr>
-      <td>
-      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110px" height="295px" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
-      <table align="left">
-        <tr></tr>
-        <table align="left"><td align="center">
-          <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
-          Bigots
-          <br>
-          Pro-ship/Pro-fic
-          <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{TERFs and Transmeds}}$
-          <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Pro-Endo}}$
-          <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Anti-Recovery}}$
-          <br>
-            $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Mr. Puzzles skins, so sorry}}$<br>$\color{#73C7C7}{\textsf{guys but I have a vendetta}}$<br>$\color{#73C7C7}{\textsf{against him}}$
-          <a href="https://www.tumblr.com/modmad/812256923227488256/re-smg4-mr-puzzles?source=share">(link to why)</a>
-            <br>
-          $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
-        </td></table>
-      </table>
-      </td>
-    </table>
+<!--- DNI & BYI -->
+<table align="center">
+  <tr></tr>
+    <td valign="top"> <!--- BYI -->
+      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="left" src="https://www.dropbox.com/scl/fi/18vddzu5vmwjo2abvdhj8/sideypas.png?rlkey=ox5jzjizo1w5hd1qw2zzb1efn&st=wbxcl5oc&raw=1" width="103" height="310" alt="side A" title="The age of bobby socks and ice cream sodas is gone.&#10;These people no longer feel constrained by the social rules of the past.&#10;An older generation could learn about fresh thinking from them.&#10;They have made what they consider their own peace with America,&#10;And are now involved in finding out WHO they are.&#10;A nation in turmoil needs the bigger, the newness, of a genre..."></a>
+      <table align="right"><td align="center">
+        <h2>$\color{#E78038}{\textsf{BEFORE YOU INTERACT}}$</h2>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{I have my idle on for 1 minute, so}}$<br>
+        $\color{#F9EBB8}{\textsf{don't worry if my pony falls}}$<br>
+        $\color{#F9EBB8}{\textsf{asleep on you.}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{If I'm not actively talking with}}$<br>
+        $\color{#73C7C7}{\textsf{someone, I'm likely off-tab, so}}$<br>
+        $\color{#73C7C7}{\textsf{whisper me if you need something!}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{PLEASE don't say anything}}$<br>
+        $\color{#F9EBB8}{\textsf{seriously sexual about me, it}}$<br>
+        $\color{#F9EBB8}{\textsf{makes me really uncomfortable!!}}$
+      </td></table>
+    </td>
+    <td valign="top">  <!--- DNI -->
+      <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110" height="295" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
+      <table align="left"><td align="center">
+        <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Bigots}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Pro-ship/Pro-fic}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{TERFs and Transmeds}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Pro-Endo}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Anti-Recovery}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Mr. Puzzles skins, so sorry}}$<br>
+        $\color{#73C7C7}{\textsf{guys but I have a vendetta}}$<br>
+        $\color{#73C7C7}{\textsf{against him}}$<a href="https://www.tumblr.com/modmad/812256923227488256/re-smg4-mr-puzzles?source=share">(link to why)</a><br>
+        $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
+      </td></table>
+    </td>
+</table>
 
 <br>
 <img src="https://drive.google.com/uc?id=1t2F0_Z9RlTupx757T_bBogYt0yAYa7wv" alt="ypas divider" width="8000px">
