@@ -20,14 +20,14 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
 
 <!--- MAIN -->
 <p align="center">
-  <a href=""><img align="left" src="https://www.dropbox.com/scl/fi/w32x2d3llqxccd272zes2/ypasstickered.png?rlkey=h4mmllvoae1fo3qgbkfxjkv9b&raw=1" width="340px" alt="Yasmine hodlding up a peace sign" title="look at her holding up a peace sign like she gives a shit god i hate her"></a> <!--- YPAS -->
-  <table border="0" align="right"> <!--- QUICK ABOUT ME TABLE -->
+  <table border="0" align="center"> <!--- QUICK ABOUT ME TABLE -->
     <tr align="center"></tr>
-      <th>
+      <th align="center">
+        <a href=""><img align="left" src="https://www.dropbox.com/scl/fi/qhtdosen1vypchli0lvwn/ypaslounge.png?rlkey=98cz2s4s64zsdn40b87rsr971&st=lysibwsl&raw=1"></a>
         <a href="https://thathandsomedevil.atabook.org/"><img src="https://www.dropbox.com/scl/fi/4xtcw4u6wx3jqz61bwhcg/atabookypas.gif?rlkey=9soyu80bipvg8lc0wbzqf5bm8&raw=1" alt="ata" height="50px" title="CLICK FOR ATABOOK" ></a>
-        <a href="https://last.fm/user/lectricstat"><img src="https://www.dropbox.com/scl/fi/nvvp1zv2x17m1v6a7himk/lastfmypas.gif?rlkey=c9czlwm9oypctwtog6awqcymq&raw=1" alt="lastfm" height="50px" title="CLICK FOR LAST.FM" ></a>
-        <a href="https://bullet-math.straw.page/"><img src="https://www.dropbox.com/scl/fi/r0kt98kss8moebucseawu/ypasstrawp.gif?rlkey=j0jsllpph1x94kx6ua3z1z31h&raw=1" alt="strawpage" height="50px" title="CLICK FOR STRAWPAGE" ></a><br>
-        <a href="https://en.pronouns.page/@bullet-math"><img src="https://www.dropbox.com/scl/fi/72401q7xbxt902chgxhei/ypasprnpg.gif?rlkey=7yydmrthhplprmxlvb8khxwgn&raw=1" alt="pronounspage" height="50px" title="CLICK FOR PRONOUNS.PAGE" ></a>
+        <a href="https://last.fm/user/lectricstat"><img src="https://www.dropbox.com/scl/fi/nvvp1zv2x17m1v6a7himk/lastfmypas.gif?rlkey=c9czlwm9oypctwtog6awqcymq&raw=1" alt="lastfm" height="50px" title="CLICK FOR LAST.FM" ></a><br>
+        <a href="https://bullet-math.straw.page/"><img src="https://www.dropbox.com/scl/fi/r0kt98kss8moebucseawu/ypasstrawp.gif?rlkey=j0jsllpph1x94kx6ua3z1z31h&raw=1" alt="strawpage" height="50px" title="CLICK FOR STRAWPAGE" ></a>
+        <a href="https://en.pronouns.page/@bullet-math"><img src="https://www.dropbox.com/scl/fi/72401q7xbxt902chgxhei/ypasprnpg.gif?rlkey=7yydmrthhplprmxlvb8khxwgn&raw=1" alt="pronounspage" height="50px" title="CLICK FOR PRONOUNS.PAGE" ></a><br>
         <a href="https://bulletmath.sprout.spot"><img src="https://www.dropbox.com/scl/fi/fdgp0blpw40l0bjytkity/sproutypas.gif?rlkey=kv0l8xt4o516cyqrykufrvqds&raw=1" alt="sprout spot" height="50px" title="CLICK FOR SPROUT.SPOT" ></a>
         <br>
         $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
@@ -37,7 +37,8 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <br>
       </th>
   </table>
-  <table border="0" align="right"> <!--- DNI & BYI -->
+  <a href=""><img align="right" src="https://www.dropbox.com/scl/fi/w32x2d3llqxccd272zes2/ypasstickered.png?rlkey=h4mmllvoae1fo3qgbkfxjkv9b&raw=1" width="340px" alt="Yasmine hodlding up a peace sign" title="look at her holding up a peace sign like she gives a shit god i hate her"></a> <!--- YPAS -->
+  <table border="0" align="center"> <!--- DNI & BYI -->
     <tr></tr>
     <td> <!--- BYI -->
       <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="left" src="https://www.dropbox.com/scl/fi/18vddzu5vmwjo2abvdhj8/sideypas.png?rlkey=ox5jzjizo1w5hd1qw2zzb1efn&st=wbxcl5oc&raw=1" width="103px" height="310px" alt="side A" title="The age of bobby socks and ice cream sodas is gone.&#10;These people no longer feel constrained by the social rules of the past.&#10;An older generation could learn about fresh thinking from them.&#10;They have made what they consider their own peace with America,&#10;And are now involved in finding out WHO they are.&#10;A nation in turmoil needs the bigger, the newness, of a genre..."></a>
@@ -58,7 +59,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         </td>
       </table>
     </table>
-    <table border="0" align="right"> <!--- DNI -->
+    <table border="0" align="center"> <!--- DNI -->
       <tr></tr>
       <td>
       <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110px" height="240px" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
@@ -81,9 +82,6 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
     </table>
   <table border="0" align="left" ><!--- F2F PLAYER -->
     <tr></tr>
-    <td align="center">
-      <a href="https://thathandsomedevil.bandcamp.com/track/f2f"><video src="https://github.com/user-attachments/assets/689479ca-8a3d-4a52-9268-631e5fbaf0e9" align="right" height=100px title="Unmute me for music!" autoplay loop></video></a>
-    </td>
   </table>
   <br>
   <table border="0" align="right"> <!--- INTERESTS -->
@@ -91,6 +89,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
     <td align="center">
       <details>
         <summary><h2>$\color{#E78038}{\textsf{Interested in my Interests? CLICK 4 MORE!!}}$</h2></summary>
+      <table><td><a href="https://thathandsomedevil.bandcamp.com/track/f2f"><video src="https://github.com/user-attachments/assets/689479ca-8a3d-4a52-9268-631e5fbaf0e9" align="right" height=100px title="Unmute me for music!" autoplay loop></video></a></td></table>
         <h2>$\color{#74C6C6}\large{\textsf{SPECIAL INTERESTS}}$</h2>
         $\color{#F9EBB8}{\textsf{Is it hard to tell that I love everything}}$ $\color{#74C6C6}\large{\textsf{That Handsome Devil}}$ $\color{#F9EBB8}{\textsf{? I've been listening to them and their}}$<br>
         $\color{#F9EBB8}{\textsf{sister bands/artists for years. I also have OCs based on each album they've made, including the Your}}$<br>
@@ -140,10 +139,12 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
     <td align="center">
       <h2>$\color{#73C7C7}{\textsf{LINK BACK TO THIS PAGE!}}$</h2>
       <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"><br>
-
+<details>
+  <summary>CODE</summary>
 ```json
   <a href="https://github.com/BULLET-MATH"><img src="https://drive.google.com/uc?id=1oqXBe5OEetZjhz2RFCNPSR9Kg7D3svGS"></a>
 ```
+</details>
   </table>
 </p>
 
