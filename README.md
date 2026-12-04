@@ -29,7 +29,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <a href="https://bullet-math.straw.page/"><img src="https://www.dropbox.com/scl/fi/r0kt98kss8moebucseawu/ypasstrawp.gif?rlkey=j0jsllpph1x94kx6ua3z1z31h&raw=1" alt="strawpage" height="50px" title="CLICK FOR STRAWPAGE" ></a>
         <a href="https://en.pronouns.page/@bullet-math"><img src="https://www.dropbox.com/scl/fi/72401q7xbxt902chgxhei/ypasprnpg.gif?rlkey=7yydmrthhplprmxlvb8khxwgn&raw=1" alt="pronounspage" height="50px" title="CLICK FOR PRONOUNS.PAGE" ></a><br>
         <a href="https://bulletmath.sprout.spot"><img src="https://www.dropbox.com/scl/fi/fdgp0blpw40l0bjytkity/sproutypas.gif?rlkey=kv0l8xt4o516cyqrykufrvqds&raw=1" alt="sprout spot" height="50px" title="CLICK FOR SPROUT.SPOT" ></a>
-        <br>
+        <br><br>
         <table><td>
           $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
           $\color{#73C7C7}{\textsf{IT / ITS}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{THEY / THEM}}$<br>
