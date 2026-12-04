@@ -31,17 +31,13 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <a href="https://bulletmath.sprout.spot"><img src="https://www.dropbox.com/scl/fi/fdgp0blpw40l0bjytkity/sproutypas.gif?rlkey=kv0l8xt4o516cyqrykufrvqds&raw=1" alt="sprout spot" height="50px" title="CLICK FOR SPROUT.SPOT" ></a>
         <br>
         <table><td>
-          <h3>$\color{#E05B34}\large{\textsf{ABOUT ME}}$</h3>
+          <h2>$\color{#E05B34}\normalsize{\textsf{ABOUT ME}}$</h2>
           $\color{#F9EBB8}{\textsf{Haii, I'm}}$ $\color{#73C7C7}\Large{\textsf{STATIC}}$ $\color{#F9EBB8}{\textsf{!!}}$<br>
           $\color{#73C7C7}{\textsf{IT / ITS}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{THEY / THEM}}$<br>
           $\color{#F9EBB8}{\textsf{TWENTY1}}$ $\color{#73C7C7}{\textsf{(July 29th 2005)}}$<br>
           $\color{#F9EBB8}{\textsf{Blasian}}$ $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{AuDHD}}$
         </td></table>
       </th>
-  </table>
-  <table border="0" align="center">
-    <tr></tr>
-    <table align="center"><td>$\color{#F9EBB8}{\LARGE{\textsf{I DON'T HIDE PEOPLE, I ONLY BLOCK CHATS!}}}$</td></table>
   </table>
 <!--- DNI & BYI -->
 <table align="center">
@@ -77,6 +73,11 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
       </td></table>
     </td>
 </table>
+
+  <table border="0" align="center">
+    <tr></tr>
+    <table align="center"><td>$\color{#F9EBB8}{\LARGE{\textsf{I DON'T HIDE PEOPLE, I ONLY BLOCK CHATS!}}}$</td></table>
+  </table>
 
 <br>
 <img src="https://drive.google.com/uc?id=1t2F0_Z9RlTupx757T_bBogYt0yAYa7wv" alt="ypas divider" width="8000px">
