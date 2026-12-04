@@ -37,7 +37,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <br>
       </th>
   </table>
-  <table border="0" align="center"> <!--- DNI & BYI -->
+  <table border="0" align="left"> <!--- DNI & BYI -->
     <tr></tr>
     <td> <!--- BYI -->
       <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="left" src="https://www.dropbox.com/scl/fi/18vddzu5vmwjo2abvdhj8/sideypas.png?rlkey=ox5jzjizo1w5hd1qw2zzb1efn&st=wbxcl5oc&raw=1" width="103px" height="310px" alt="side A" title="The age of bobby socks and ice cream sodas is gone.&#10;These people no longer feel constrained by the social rules of the past.&#10;An older generation could learn about fresh thinking from them.&#10;They have made what they consider their own peace with America,&#10;And are now involved in finding out WHO they are.&#10;A nation in turmoil needs the bigger, the newness, of a genre..."></a>
@@ -58,7 +58,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         </td>
       </table>
     </table>
-    <table border="0" align="center"> <!--- DNI -->
+    <table border="0" align="right"> <!--- DNI -->
       <tr></tr>
       <td>
       <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110px" height="240px" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
@@ -67,6 +67,15 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         <td align="center">
           <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
           $\color{#E05B34}{\textsf{🌣}}$ <a href="https://dni-criteria.carrd.co/"><ins>Basic DNI Criteria</a>
+          Bigots
+          <br>
+          Pro-ship/Pro-fic
+          <br>
+          TERFs & Transmeds
+          <br>
+          Pro-endo
+          <br>
+          Anti-Recovery
           <br>
           $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
           <br>
