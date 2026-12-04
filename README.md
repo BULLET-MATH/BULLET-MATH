@@ -67,7 +67,7 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Anti-Recovery}}$<br>
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Mr. Puzzles skins, so sorry}}$<br>
         $\color{#73C7C7}{\textsf{guys but I have a vendetta}}$<br>
-        $\color{#73C7C7}{\textsf{against him}}$<a href="https://www.tumblr.com/modmad/812256923227488256/re-smg4-mr-puzzles?source=share">(link to why)</a><br>
+        $\color{#73C7C7}{\textsf{against him }}$<a href="https://www.tumblr.com/modmad/812256923227488256/re-smg4-mr-puzzles?source=share">(link to why)</a><br>
         $\color{#E05B34}{\textsf{🌣}}$ <a href="https://github.com/Vexuliii"><ins>Vexulii</ins></a>
       </td></table>
     </td>
