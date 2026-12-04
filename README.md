@@ -63,8 +63,8 @@ https://github.com/JeffreyCA/lastfm-recently-played-readme/blob/master/README.md
       <a href="https://thathandsomedevil.bandcamp.com/album/your-parents-are-sellouts"><img align="right" src="https://www.dropbox.com/scl/fi/z6pz38yjxbcbeaneswbup/sideypas2.png?rlkey=ctdifjvevsonlfhfh8mmunyo4&st=b7m8p8x3&raw=1" width="110" height="290" alt="side B" title="The extreme danger today is that which is created by the closed mind.&#10;We must not accept some facts about the society and ignore others.&#10;It can mean the end of a fine future."></a>
       <table align="left"><td align="center">
         <h2>$\color{#E78038}{\textsf{DO NOT INTERACT}}$</h2>
-        $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Bigots}}$<br>
-        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Pro-ship/Pro-fic}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Bigots}}$<br>
+        $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Pro-ship/Pro-fic}}$<br>
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{TERFs and Transmeds}}$<br>
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#73C7C7}{\textsf{Pro-Endo}}$<br>
         $\color{#E05B34}{\textsf{🌣}}$ $\color{#F9EBB8}{\textsf{Anti-Recovery}}$<br>
